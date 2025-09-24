@@ -1,0 +1,392 @@
+[
+  {
+    "user_command": "“小采小采，前进”",
+    "audio_file": "forward.wav",
+    "file_path": "output_audio/forward.wav"
+  },
+  {
+    "user_command": "“小采小采，后退”",
+    "audio_file": "backward.wav",
+    "file_path": "output_audio/backward.wav"
+  },
+  {
+    "user_command": "“小采小采，停”",
+    "audio_file": "stop.wav",
+    "file_path": "output_audio/stop.wav"
+  },
+  {
+    "user_command": "“小采小采，过来”",
+    "audio_file": "come_here.wav",
+    "file_path": "output_audio/come_here.wav"
+  },
+  {
+    "user_command": "“小采小采，休眠”",
+    "audio_file": "sleep.wav",
+    "file_path": "output_audio/sleep.wav"
+  },
+  {
+    "user_command": "“小采小采，自主建图”",
+    "audio_file": "auto_mapping.wav",
+    "file_path": "output_audio/auto_mapping.wav"
+  },
+  {
+    "user_command": "“小采小采，导航”",
+    "audio_file": "navigation.wav",
+    "file_path": "output_audio/navigation.wav"
+  },
+  {
+    "user_command": "“小采小采，去I点”",
+    "audio_file": "go_to_I.wav",
+    "file_path": "output_audio/go_to_I.wav"
+  },
+  {
+    "user_command": "“小采小采，去J点”",
+    "audio_file": "go_to_J.wav",
+    "file_path": "output_audio/go_to_J.wav"
+  },
+  {
+    "user_command": "“小采小采，去K点”",
+    "audio_file": "go_to_K.wav",
+    "file_path": "output_audio/go_to_K.wav"
+  },
+  {
+    "user_command": "“小采小采，去O点”",
+    "audio_file": "go_to_O.wav",
+    "file_path": "output_audio/go_to_O.wav"
+  },
+  {
+    "user_command": "“小采小采，去P点”",
+    "audio_file": "go_to_P.wav",
+    "file_path": "output_audio/go_to_P.wav"
+  },
+  {
+    "user_command": "“小采小采，去Q点”",
+    "audio_file": "go_to_Q.wav",
+    "file_path": "output_audio/go_to_Q.wav"
+  },
+  {
+    "user_command": "“小采小采，左转”",
+    "audio_file": "turn_left.wav",
+    "file_path": "output_audio/turn_left.wav"
+  },
+  {
+    "user_command": "“小采小采，右转”",
+    "audio_file": "turn_right.wav",
+    "file_path": "output_audio/turn_right.wav"
+  },
+  {
+    "user_command": "“小采小采，雷达跟随”",
+    "audio_file": "radar_follow.wav",
+    "file_path": "output_audio/radar_follow.wav"
+  },
+  {
+    "user_command": "“小采小采，色块跟随”",
+    "audio_file": "color_follow.wav",
+    "file_path": "output_audio/color_follow.wav"
+  },
+  {
+    "user_command": "“小采小采，用左臂采摘”",
+    "audio_file": "left_arm_picking.wav",
+    "file_path": "output_audio/left_arm_picking.wav"
+  },
+  {
+    "user_command": "“小采小采，右臂采摘”",
+    "audio_file": "right_arm_picking.wav",
+    "file_path": "output_audio/right_arm_picking.wav"
+  },
+  {
+    "user_command": "“小采小采，双臂同时采摘”",
+    "audio_file": "both_arms_picking.wav",
+    "file_path": "output_audio/both_arms_picking.wav"
+  },
+  {
+    "user_command": "“小采小采，你是干什么的？”",
+    "audio_file": "what_are_you.wav",
+    "file_path": "output_audio/what_are_you.wav"
+  },
+  {
+    "user_command": "“小采小采，你从哪来？”",
+    "audio_file": "where_from.wav",
+    "file_path": "output_audio/where_from.wav"
+  },
+  {
+    "user_command": "“小采小采，你摘的草莓甜吗？”",
+    "audio_file": "strawberry_sweet.wav",
+    "file_path": "output_audio/strawberry_sweet.wav"
+  },
+  {
+    "user_command": "“小采小采，谢谢你”",
+    "audio_file": "thank_you.wav",
+    "file_path": "output_audio/thank_you.wav"
+  },
+  {
+    "user_command": "“小采小采，扫描草莓成熟度”",
+    "audio_file": "scan_ripeness.wav",
+    "file_path": "output_audio/scan_ripeness.wav"
+  },
+  {
+    "user_command": "“小采小采，你怎么摘草莓不损伤？”",
+    "audio_file": "no_damage_tech.wav",
+    "file_path": "output_audio/no_damage_tech.wav"
+  },
+  {
+    "user_command": "“小采小采，你会分级吗？”",
+    "audio_file": "can_classify.wav",
+    "file_path": "output_audio/can_classify.wav"
+  },
+  {
+    "user_command": "“小采小采，你不怕光线变化吗？”",
+    "audio_file": "light_resistant.wav",
+    "file_path": "output_audio/light_resistant.wav"
+  },
+  {
+    "user_command": "“小采小采，暂停工作”",
+    "audio_file": "stop.wav",
+    "file_path": "output_audio/stop.wav"
+  },
+  {
+    "user_command": "“小采小采，你怎么知道先摘哪个草莓？”",
+    "audio_file": "pick_order.wav",
+    "file_path": "output_audio/pick_order.wav"
+  },
+  {
+    "user_command": "“小采小采，关闭”",
+    "audio_file": "close.wav",
+    "file_path": "output_audio/close.wav"
+  },
+  {
+    "user_command": "“小采小采，打开”",
+    "audio_file": "open.wav",
+    "file_path": "output_audio/open.wav"
+  },
+  {
+    "user_command": "“小采小采，开始”",
+    "audio_file": "start.wav",
+    "file_path": "output_audio/start.wav"
+  },
+  {
+    "user_command": "“小采小采，二维建图”",
+    "audio_file": "2d_mapping.wav",
+    "file_path": "output_audio/2d_mapping.wav"
+  },
+  {
+    "user_command": "“小采小采，关闭二维建图”",
+    "audio_file": "close.wav",
+    "file_path": "output_audio/close.wav"
+  },
+  {
+    "user_command": "“小采小采，二维导航”",
+    "audio_file": "navigation.wav",
+    "file_path": "output_audio/navigation.wav"
+  },
+  {
+    "user_command": "“小采小采，关闭二维导航”",
+    "audio_file": "navigation.wav",
+    "file_path": "output_audio/navigation.wav"
+  },
+  {
+    "user_command": "“小采小采，关闭三维建图”",
+    "audio_file": "close.wav",
+    "file_path": "output_audio/close.wav"
+  },
+  {
+    "user_command": "“小采小采，打开三维建图”",
+    "audio_file": "open.wav",
+    "file_path": "output_audio/open.wav"
+  },
+  {
+    "user_command": "“小采小采，关闭三维导航”",
+    "audio_file": "navigation.wav",
+    "file_path": "output_audio/navigation.wav"
+  },
+  {
+    "user_command": "“小采小采，打开三维导航”",
+    "audio_file": "navigation.wav",
+    "file_path": "output_audio/navigation.wav"
+  },
+  {
+    "user_command": "“小采小采，增强现实关闭”",
+    "audio_file": "close.wav",
+    "file_path": "output_audio/close.wav"
+  },
+  {
+    "user_command": "“小采小采，增强现实打开”",
+    "audio_file": "open.wav",
+    "file_path": "output_audio/open.wav"
+  },
+  {
+    "user_command": "“小采小采，唤醒”",
+    "audio_file": "awake.wav",
+    "file_path": "output_audio/awake.wav"
+  },
+  {
+    "user_command": "“小采小采，车后退”",
+    "audio_file": "backward.wav",
+    "file_path": "output_audio/backward.wav"
+  },
+  {
+    "user_command": "“小采小采，车前移”",
+    "audio_file": "car_front.wav",
+    "file_path": "output_audio/car_front.wav"
+  },
+  {
+    "user_command": "“小采小采，关闭分类”",
+    "audio_file": "close.wav",
+    "file_path": "output_audio/close.wav"
+  },
+  {
+    "user_command": "“小采小采，打开分类”",
+    "audio_file": "open.wav",
+    "file_path": "output_audio/open.wav"
+  },
+  {
+    "user_command": "“小采小采，关闭节点”",
+    "audio_file": "close.wav",
+    "file_path": "output_audio/close.wav"
+  },
+  {
+    "user_command": "“小采小采，寻找”",
+    "audio_file": "find.wav",
+    "file_path": "output_audio/find.wav"
+  },
+  {
+    "user_command": "“小采小采，关闭KCF跟踪”",
+    "audio_file": "close.wav",
+    "file_path": "output_audio/close.wav"
+  },
+  {
+    "user_command": "“小采小采，打开KCF跟踪”",
+    "audio_file": "open.wav",
+    "file_path": "output_audio/open.wav"
+  },
+  {
+    "user_command": "“小采小采，关闭线检测”",
+    "audio_file": "close.wav",
+    "file_path": "output_audio/close.wav"
+  },
+  {
+    "user_command": "“小采小采，打开线检测”",
+    "audio_file": "open.wav",
+    "file_path": "output_audio/open.wav"
+  },
+  {
+    "user_command": "“小采小采，关闭导航”",
+    "audio_file": "navigation.wav",
+    "file_path": "output_audio/navigation.wav"
+  },
+  {
+    "user_command": "“小采小采，好的”",
+    "audio_file": "OK.wav",
+    "file_path": "output_audio/OK.wav"
+  },
+  {
+    "user_command": "“小采小采，打开节点”",
+    "audio_file": "open.wav",
+    "file_path": "output_audio/open.wav"
+  },
+  {
+    "user_command": "“小采小采，结束建图”",
+    "audio_file": "overmap.wav",
+    "file_path": "output_audio/overmap.wav"
+  },
+  {
+    "user_command": "“小采小采，关闭纯视觉建图”",
+    "audio_file": "close.wav",
+    "file_path": "output_audio/close.wav"
+  },
+  {
+    "user_command": "“小采小采，打开纯视觉建图”",
+    "audio_file": "open.wav",
+    "file_path": "output_audio/open.wav"
+  },
+  {
+    "user_command": "“小采小采，关闭纯视觉导航”",
+    "audio_file": "navigation.wav",
+    "file_path": "output_audio/navigation.wav"
+  },
+  {
+    "user_command": "“小采小采，打开纯视觉导航”",
+    "audio_file": "navigation.wav",
+    "file_path": "output_audio/navigation.wav"
+  },
+  {
+    "user_command": "“小采小采，到达目标”",
+    "audio_file": "reach_goal.wav",
+    "file_path": "output_audio/reach_goal.wav"
+  },
+  {
+    "user_command": "“小采小采，关闭雷达”",
+    "audio_file": "close.wav",
+    "file_path": "output_audio/close.wav"
+  },
+  {
+    "user_command": "“小采小采，打开雷达”",
+    "audio_file": "open.wav",
+    "file_path": "output_audio/open.wav"
+  },
+  {
+    "user_command": "“小采小采，关闭RRT规划”",
+    "audio_file": "close.wav",
+    "file_path": "output_audio/close.wav"
+  },
+  {
+    "user_command": "“小采小采，打开RRT规划”",
+    "audio_file": "open.wav",
+    "file_path": "output_audio/open.wav"
+  },
+  {
+    "user_command": "“小采小采，语音搜索”",
+    "audio_file": "search_voice.wav",
+    "file_path": "output_audio/search_voice.wav"
+  },
+  {
+    "user_command": "“小采小采，睡觉”",
+    "audio_file": "sleep_mode.wav",
+    "file_path": "output_audio/sleep_mode.wav"
+  },
+  {
+    "user_command": "“小采小采，停止”",
+    "audio_file": "stop.wav",
+    "file_path": "output_audio/stop.wav"
+  },
+  {
+    "user_command": "“小采小采，跟踪器”",
+    "audio_file": "Tracker.wav",
+    "file_path": "output_audio/Tracker.wav"
+  },
+  {
+    "user_command": "“小采小采，向左转”",
+    "audio_file": "turn_left.wav",
+    "file_path": "output_audio/turn_left.wav"
+  },
+  {
+    "user_command": "“小采小采，向右转”",
+    "audio_file": "turn_right.wav",
+    "file_path": "output_audio/turn_right.wav"
+  },
+  {
+    "user_command": "“小采小采，关闭视觉”",
+    "audio_file": "close.wav",
+    "file_path": "output_audio/close.wav"
+  },
+  {
+    "user_command": "“小采小采，打开视觉”",
+    "audio_file": "open.wav",
+    "file_path": "output_audio/open.wav"
+  },
+  {
+    "user_command": "“小采小采，语音控制”",
+    "audio_file": "voice_control.wav",
+    "file_path": "output_audio/voice_control.wav"
+  },
+  {
+    "user_command": "“小采小采，关闭网络”",
+    "audio_file": "close.wav",
+    "file_path": "output_audio/close.wav"
+  },
+  {
+    "user_command": "“小采小采，打开网络”",
+    "audio_file": "open.wav",
+    "file_path": "output_audio/open.wav"
+  }
+]
